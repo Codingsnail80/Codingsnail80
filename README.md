@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Codingsnail80 I
-- I love to program, work on open sourcce projects, and build computers.
+- I love to program, work on open source projects, and build computers.
 - languages: Python(well), Java(still learning), C/C++(still learning)
 - hope your having a good day (☞ﾟヮﾟ)☞
 
